@@ -23,9 +23,9 @@ Open the [latest release](https://github.com/rvedad/nuvo-releases/releases/lates
 
 Not sure which Android file? Use **arm64**. If it says "App not installed", try **armv7**.
 
-### Neutral name: Network Tools
+### Neutral name
 
-The `NetworkTools-…` files are the same app under a plain name and icon, for when you'd rather not have a VPN app visible on your device. The regular app can also switch to the neutral name in Settings.
+In Settings, the app can switch to a plain name and icon, "Network Tools", for when you'd rather not have a VPN app visible on your device.
 
 ## First run
 
@@ -68,6 +68,6 @@ Nuvo bundles [Xray-core](https://github.com/XTLS/Xray-core) (MPL-2.0) and [sing-
 | **مک** (M1 و جدیدتر) | `Nuvo-<version>-macos.dmg` |
 | **لینوکس** | `nuvo_<version>_amd64.deb` یا `.AppImage` |
 
-- فایل‌های `NetworkTools-…` همان برنامه با نام و آیکون ساده («ابزار شبکه») هستند، برای وقتی که نمی‌خواهید برنامهٔ VPN روی گوشی‌تان دیده شود.
+- در تنظیمات می‌توانید نام و آیکون برنامه را به «ابزار شبکه» تغییر دهید، برای وقتی که نمی‌خواهید برنامهٔ VPN روی گوشی‌تان دیده شود.
 - اگر فایل را از کانال یا سایت دیگری گرفته‌اید، کد SHA-256 آن را با فایل `SHA256SUMS` همین صفحه مقایسه کنید.
 - بدون حساب کاربری، بدون ردیابی و آمار. کانفیگ‌ها رمزگذاری‌شده روی دستگاه شما ذخیره می‌شوند.
